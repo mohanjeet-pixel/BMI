@@ -1,0 +1,1 @@
+(function(){function go(){var b=document.querySelector("#tabs button[data-t=ov]");if(b){if(b.classList.contains("on")){var d=document.querySelector("#tabs button[data-t=dl]");if(d)d.click();}b.remove();}}go();setTimeout(go,900);setTimeout(go,2500);})();

@@ -1,0 +1,1 @@
+if((window.BMI_USER||{}).role==="territory")(function(){function banner(){if(document.getElementById("territory-banner"))return;var d=document.createElement("div");d.id="territory-banner";d.textContent=(window.BMI_USER||{}).banner||"";document.body.insertBefore(d,document.body.firstChild);}if(document.body)banner();else document.addEventListener("DOMContentLoaded",banner);})();

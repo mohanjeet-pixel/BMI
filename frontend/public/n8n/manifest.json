@@ -1,0 +1,190 @@
+{
+ "staff": {
+  "bodyAttr": "class=\"trad\"",
+  "css": "/n8n/css/staff.css",
+  "js": [
+   {
+    "src": "/n8n/lib/chart.umd.min.js"
+   },
+   {
+    "id": "inline0",
+    "file": "/n8n/js/staff-inline0.js"
+   },
+   {
+    "id": "bmi-boot-js",
+    "file": "/n8n/js/staff-bmi-boot-js.js"
+   },
+   {
+    "id": "main",
+    "file": "/n8n/js/staff-main.js"
+   },
+   {
+    "id": "um-note-js",
+    "file": "/n8n/js/staff-um-note-js.js"
+   },
+   {
+    "id": "btn-order-js",
+    "file": "/n8n/js/staff-btn-order-js.js"
+   },
+   {
+    "id": "lay-btn-js",
+    "file": "/n8n/js/staff-lay-btn-js.js"
+   },
+   {
+    "id": "bmi-eye-js",
+    "file": "/n8n/js/staff-bmi-eye-js.js"
+   },
+   {
+    "id": "so-pins-js",
+    "file": "/n8n/js/staff-so-pins-js.js"
+   },
+   {
+    "id": "asp-js",
+    "file": "/n8n/js/staff-asp-js.js"
+   },
+   {
+    "id": "tgt-tips-js",
+    "file": "/n8n/js/staff-tgt-tips-js.js"
+   },
+   {
+    "id": "dpms-tip",
+    "file": "/n8n/js/staff-dpms-tip.js"
+   },
+   {
+    "id": "cpm-tip",
+    "file": "/n8n/js/staff-cpm-tip.js"
+   },
+   {
+    "id": "territory-scope",
+    "file": "/n8n/js/staff-territory-scope.js"
+   },
+   {
+    "id": "bmi-time",
+    "file": "/n8n/js/staff-bmi-time.js"
+   },
+   {
+    "id": "bmi-signout",
+    "file": "/n8n/js/staff-bmi-signout.js"
+   },
+   {
+    "id": "bmi-batch",
+    "file": "/n8n/js/staff-bmi-batch.js"
+   },
+   {
+    "id": "bmi-clean",
+    "file": "/n8n/js/staff-bmi-clean.js"
+   },
+   {
+    "id": "bmi-hi-js",
+    "file": "/n8n/js/staff-bmi-hi-js.js"
+   },
+   {
+    "id": "bmi-v36-js",
+    "file": "/n8n/js/staff-bmi-v36-js.js"
+   },
+   {
+    "id": "bmi-dv48-js",
+    "file": "/n8n/js/staff-bmi-dv48-js.js"
+   },
+   {
+    "id": "bmi-dv49-js",
+    "file": "/n8n/js/staff-bmi-dv49-js.js"
+   }
+  ],
+  "body": "/n8n/body-staff.html"
+ },
+ "dealer": {
+  "bodyAttr": "class=\"trad\"",
+  "css": "/n8n/css/dealer.css",
+  "js": [
+   {
+    "src": "/n8n/lib/chart.umd.min.js"
+   },
+   {
+    "id": "inline0",
+    "file": "/n8n/js/dealer-inline0.js"
+   },
+   {
+    "id": "bmi-boot-js",
+    "file": "/n8n/js/dealer-bmi-boot-js.js"
+   },
+   {
+    "id": "main",
+    "file": "/n8n/js/dealer-main.js"
+   },
+   {
+    "id": "um-note-js",
+    "file": "/n8n/js/dealer-um-note-js.js"
+   },
+   {
+    "id": "btn-order-js",
+    "file": "/n8n/js/dealer-btn-order-js.js"
+   },
+   {
+    "id": "lay-btn-js",
+    "file": "/n8n/js/dealer-lay-btn-js.js"
+   },
+   {
+    "id": "bmi-eye-js",
+    "file": "/n8n/js/dealer-bmi-eye-js.js"
+   },
+   {
+    "id": "so-pins-js",
+    "file": "/n8n/js/dealer-so-pins-js.js"
+   },
+   {
+    "id": "asp-js",
+    "file": "/n8n/js/dealer-asp-js.js"
+   },
+   {
+    "id": "tgt-tips-js",
+    "file": "/n8n/js/dealer-tgt-tips-js.js"
+   },
+   {
+    "id": "dpms-tip",
+    "file": "/n8n/js/dealer-dpms-tip.js"
+   },
+   {
+    "id": "cpm-tip",
+    "file": "/n8n/js/dealer-cpm-tip.js"
+   },
+   {
+    "id": "dealer-scope",
+    "file": "/n8n/js/dealer-dealer-scope.js"
+   },
+   {
+    "id": "bmi-time",
+    "file": "/n8n/js/dealer-bmi-time.js"
+   },
+   {
+    "id": "bmi-signout",
+    "file": "/n8n/js/dealer-bmi-signout.js"
+   },
+   {
+    "id": "bmi-batch",
+    "file": "/n8n/js/dealer-bmi-batch.js"
+   },
+   {
+    "id": "bmi-clean",
+    "file": "/n8n/js/dealer-bmi-clean.js"
+   },
+   {
+    "id": "bmi-dv13-js",
+    "file": "/n8n/js/dealer-bmi-dv13-js.js"
+   },
+   {
+    "id": "bmi-hi-js",
+    "file": "/n8n/js/dealer-bmi-hi-js.js"
+   },
+   {
+    "id": "bmi-v36-js",
+    "file": "/n8n/js/dealer-bmi-v36-js.js"
+   },
+   {
+    "id": "bmi-dv49-js",
+    "file": "/n8n/js/dealer-bmi-dv49-js.js"
+   }
+  ],
+  "body": "/n8n/body-dealer.html"
+ }
+}

@@ -1,0 +1,1 @@
+(function(){function f(){document.querySelectorAll('button[data-v=dp]').forEach(function(b){var t='DPMS score = calls closed ÷ calls booked (CRM, latest date), dealers serving the area; target 90%';if(b.title!==t)b.title=t;});}var x;new MutationObserver(function(){clearTimeout(x);x=setTimeout(f,150);}).observe(document.body,{childList:true,subtree:true});f();})();

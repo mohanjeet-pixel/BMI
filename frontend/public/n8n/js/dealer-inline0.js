@@ -1,0 +1,1 @@
+function bmiLog(a,d){try{fetch('/api/bmi-log',{method:'POST',credentials:'same-origin',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({op:'event',action:a,detail:String(d==null?'':d).slice(0,160),tok:(window.BMI_USER||{}).tok||''})}).catch(function(){});}catch(e){}}

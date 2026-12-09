@@ -1,0 +1,10 @@
+/* Only the loading / error screen and the demo box; every dashboard and sign-in style comes from public/n8n (the n8n page CSS). */
+body { margin: 0; font-family: 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif; }
+.cover { min-height: 100vh; display: grid; place-items: center; background: linear-gradient(135deg, #064e3b, #0f766e); color: #fff; font: 600 18px 'Segoe UI', Arial, sans-serif; letter-spacing: .3px; }
+.msg-card { background: #fff; color: #1d1d1f; border-radius: 14px; padding: 26px 30px; max-width: 460px; text-align: center; box-shadow: 0 12px 40px rgba(0,0,0,.25); font-weight: 400; }
+.msg-card b { display: block; font-size: 18px; margin-bottom: 8px; color: #047857; }
+.msg-card button { margin-top: 12px; border: 1px solid #047857; background: #047857; color: #fff; border-radius: 8px; padding: 8px 14px; font: 600 13px Arial; cursor: pointer; }
+.msg-card button + button { background: #fff; color: #047857; }
+.bmi-demo { position: fixed; right: 16px; bottom: 16px; z-index: 50; background: #fff8e1; border: 1px solid #e0b000; border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; font: 12px Arial; box-shadow: 0 6px 18px rgba(0,0,0,.15); }
+.bmi-demo select, .bmi-demo button { font: 12px Arial; padding: 5px 8px; }
+.bmi-demo span { color: #7a5b00; }

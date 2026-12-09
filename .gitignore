@@ -1,0 +1,13 @@
+node_modules/
+frontend/dist/
+backend/data/
+backend/data-test/
+.env
+*.env
+!.env.example
+*service-account*.json
+*.pem
+*.key
+.DS_Store
+npm-debug.log*
+backend/sources.json

@@ -1,0 +1,1 @@
+(function(){function f(){document.querySelectorAll('button[data-v=cpm]').forEach(function(b){var t='Cost per machine (₹) of the state head owning the area, average of the selected months; green = lower cost';if(b.title!==t)b.title=t;});}var x;new MutationObserver(function(){clearTimeout(x);x=setTimeout(f,150);}).observe(document.body,{childList:true,subtree:true});f();})();

@@ -1,0 +1,6 @@
+(function(){var U=window.BMI_USER||{};if(!U.signedIn)return;
+function mk(){var a=document.createElement('a');a.href='?logout=1';a.textContent='Sign out / switch user';a.title='Signed in as '+(U.name||U.email||'')+(U.role==='dealer'?' (dealer view)':'');a.addEventListener('click',function(){try{if(typeof bmiLog==='function')bmiLog('Signed out','');}catch(e){}});return a;}
+function put(){var r=document.getElementById('refresh');var tb=r&&r.parentNode;var so=document.getElementById('bmiSO');if(!so){so=mk();so.id='bmiSO';}
+if(tb){if(so.parentNode!==tb||tb.lastElementChild!==so){so.classList.remove('fx');tb.appendChild(so);}var eye=document.querySelector('.bmi-eye');if(eye&&eye.parentNode!==tb){eye.classList.add('tb');tb.insertBefore(eye,so);}}else if(!so.parentNode){so.classList.add('fx');document.body.appendChild(so);}
+var b=document.getElementById('dealer-banner');if(b&&!b.querySelector('.bmiSOb')){var x=mk();x.className='bmiSOb';b.appendChild(x);}}
+put();setTimeout(put,500);setTimeout(put,1500);})();

@@ -1,0 +1,87 @@
+<div id=bmi-cover role=status aria-live=polite><div><b>BULL</b>Bull Market Intelligence · loading<i></i></div></div>
+<header class="top">
+<div class="bar">
+<div class="brand"><span class="logo-pill"><img id="__logo" src="/n8n/img/i_966f258172.png" alt="BULL"></span><div><h1>Bull Market Intelligence</h1><div class="sub">Backhoe-loader registrations · market share · dealer performance</div></div></div>
+<div class="bp-hero" role="img" aria-label="BULL, Performance Leader. Project BULL Market Dominance"><div class="bp-in"><span class="bp-band"></span><span class="bp-speed"><i></i><i></i><i></i></span><span class="bp-pic"><img src="/n8n/img/i_bbe5140404.webp" alt=""></span><span class="bp-txt"><b>BULL</b><em>PERFORMANCE LEADER</em><u class="bp-proj">PROJECT BULL MARKET DOMINANCE</u></span></div></div><div class="hdr-right">
+<span class="stamp" id="stamp"></span>
+<button class="btn" id="reset" title="Clear all filters">Reset filters</button>
+<button class="btn" id="theme" title="Switch light/dark">◐ Theme</button>
+
+<a class="btn primary" id="refresh" href="?" title="Reload latest data from the master sheet">↻ Refresh data</a>
+</div>
+</div>
+<nav class="tabs" id="tabs">
+<button data-t="trad" class="on">Traditional</button>
+<button data-t="ov">Executive Overview</button>
+<button data-t="tr">Month-wise Trends</button>
+<button data-t="dl">Dealer Performance</button>
+<button data-t="team">Sales Team</button>
+<button data-t="geo">State &amp; RTO</button>
+<button data-t="cmp">Competition</button>
+</nav>
+</header>
+<div class="wrap">
+<div class="filters">
+<div class="frow" id="frow"></div>
+<div class="months" id="months"></div>
+</div>
+<section class="tab" id="t-ov">
+<div class="kpis" id="kpis"></div>
+<div class="ins" id="insights"></div>
+<div class="grid g2">
+<div class="card"><h3>BULL registrations by month</h3><div class="cs" id="ov1s"></div><div class="cv"><canvas id="c_ov_vol"></canvas></div></div>
+<div class="card"><h3>BULL market share by month</h3><div class="cs" id="ov2s"></div><div class="cv"><canvas id="c_ov_ms"></canvas></div></div>
+</div>
+<div class="grid g2">
+<div class="card"><h3>OEM market share</h3><div class="cs">Selected period vs same period last year</div><div class="cv"><canvas id="c_ov_oem"></canvas></div></div>
+<div class="card"><div class="chead"><div><h3>Zone &amp; AM scorecard</h3><div class="cs">Industry, BULL volume and share for the selected period</div></div></div><div id="tb_zone"></div></div>
+</div>
+<div class="grid g2">
+<div class="card"><h3>Top 10 dealers · BULL volume</h3><div class="cs">Selected period</div><div class="cv tall"><canvas id="c_ov_topd"></canvas></div></div>
+<div class="card"><h3>Biggest share movers (dealers)</h3><div class="cs">Change in BULL share vs same period last year, pp · dealers with industry ≥ 20</div><div class="cv tall"><canvas id="c_ov_move"></canvas></div></div>
+</div>
+</section>
+<section class="tab" id="t-tr">
+<div class="card" style="margin-bottom:16px"><h3>Industry registrations by OEM · all months</h3><div class="cs">Stacked by OEM. Geography filters apply; month chips do not.</div><div class="cv tall"><canvas id="c_tr_stack"></canvas></div></div>
+<div class="grid g2">
+<div class="card"><h3>Market share trend by OEM</h3><div class="cs">JCB (~80% share) is hidden so the rest stay readable — click a legend item to show or hide an OEM</div><div class="cv tall"><canvas id="c_tr_share"></canvas></div></div>
+<div class="card"><h3>BULL vs industry growth</h3><div class="cs">Month volume indexed to the first month shown = 100</div><div class="cv tall"><canvas id="c_tr_idx"></canvas></div></div>
+</div>
+<div class="card"><div class="chead"><div><h3>Month-wise matrix</h3><div class="cs" id="mxs"></div></div><div class="tools"><div class="seg" id="mxmode"><button data-v="q" class="on">Volume</button><button data-v="s">Share %</button></div><button class="btn" id="mxcsv">CSV</button></div></div><div id="tb_mx"></div></div>
+</section>
+<section class="tab" id="t-dl">
+<div class="kpis" id="dkpis"></div>
+<div class="card" style="margin-bottom:16px"><div class="chead"><div><h3>Dealer scorecard</h3><div class="cs">Click a dealer for the full drill-down. Trend = BULL share by month in the selected FY.</div></div><div class="tools"><input class="search" id="dsearch" placeholder="Search dealer / state / head"><button class="btn" id="dcsv">CSV</button></div></div><div id="tb_dl"></div></div>
+<div class="card"><div class="chead"><div><h3>Dealer × month heatmap</h3><div class="cs" id="hms"></div></div><div class="tools"><div class="seg" id="hmmode"><button data-v="b" class="on">BULL volume</button><button data-v="s">BULL share %</button><button data-v="i">Industry</button></div></div></div><div id="tb_hm"></div></div>
+</section>
+<section class="tab" id="t-team">
+<div class="kpis" id="tkpis"></div>
+<div class="card" style="margin-bottom:16px"><div class="chead"><div><h3 id="tch">BULL share by person</h3><div class="cs">Selected period vs same period last year · territories with industry ≥ 20 · click a bar to filter</div></div><div class="tools"><div class="seg" id="lvlmode"><button data-v="zh">GM</button><button data-v="sh">AM (state head)</button><button data-v="aam">AAM</button><button data-v="tm" class="on">TM</button></div></div></div><div class="cv tall"><canvas id="c_team"></canvas></div></div>
+<div class="card"><div class="chead"><div><h3 id="tth">Sales team scorecard</h3><div class="cs">From CRM MASTER, joined on state + district + dealer · OPEN = no one assigned · click a row to filter the whole dashboard</div></div><div class="tools"><input class="search" id="tsearch" placeholder="Search name / AM / GM"><button class="btn" id="tcsv">CSV</button></div></div><div id="tb_team"></div></div>
+<div class="card" style="margin-top:16px"><div class="chead"><div><h3 id="cpm_h">Cost per machine by state head</h3><div class="cs">From the “Cost per machine SH wise” sheet · ₹ per machine · average of the selected months · 0 or blank = no data · lower is better · TM and AAM rows in the scorecard above show their state head’s figure</div></div><div class="tools"><input class="search" id="cpm_q" placeholder="Search state head / state"><button class="btn" id="cpm_csv">CSV</button></div></div><div id="tb_cpm"></div></div>
+</section>
+<section class="tab" id="t-geo">
+<div class="grid g2">
+<div class="card"><h3>BULL share by state</h3><div class="cs">States with industry ≥ 25 in the selected period · click a bar to filter</div><div class="cv tall"><canvas id="c_geo_st"></canvas></div></div>
+<div class="card"><div class="chead"><div><h3>White-space RTOs</h3><div class="cs">Highest industry volume with zero BULL registrations — biggest opportunities</div></div></div><div id="tb_ws"></div></div>
+</div>
+<div class="card" style="margin-bottom:16px"><div class="chead"><div><h3>State scorecard</h3><div class="cs">Click a state to filter the whole dashboard</div></div><div class="tools"><button class="btn" id="stcsv">CSV</button></div></div><div id="tb_st"></div></div>
+<div class="card"><div class="chead"><div><h3>RTO scorecard</h3><div class="cs">Every RTO with registrations in the selected period</div></div><div class="tools"><div class="seg" id="rtomode"><button data-v="all" class="on">All</button><button data-v="ws">White space</button><button data-v="win">BULL leads</button></div><input class="search" id="rsearch" placeholder="Search RTO / district / dealer"><button class="btn" id="rcsv">CSV</button></div></div><div id="tb_rto"></div></div>
+</section>
+<section class="tab" id="t-cmp">
+<div class="grid g2">
+<div class="card"><div class="chead"><div><h3>OEM scorecard</h3><div class="cs">Selected period vs same period last year</div></div></div><div id="tb_oem"></div></div>
+<div class="card"><h3>OEM volume · this year vs last year</h3><div class="cs">Same months, same geography</div><div class="cv"><canvas id="c_cmp_yoy"></canvas></div></div>
+</div>
+<div class="card"><div class="chead"><div><h3>OEM share by state</h3><div class="cs">Share of industry within each state · darker = higher share</div></div><div class="tools"><button class="btn" id="smcsv">CSV</button></div></div><div id="tb_sm"></div></div>
+</section>
+<section class="tab on" id="t-trad"><div class="lk-nav" id="lknav"><button data-p="mp" class="on">Market Progress</button><button data-p="tf">Top Focus Regions</button><button data-p="sw">Statewise Focus</button></div><div class="lk-wrap"><div class="lk-page lk" id="lk"></div></div></section>
+</div>
+<div class="modal" id="modal"><div class="mbox" id="mbox"></div></div>
+
+
+
+
+
+
+<meta id=bmi-dv3><meta id=bmi-dv4><meta id=bmi-dv5><meta id=bmi-dv6><meta id=bmi-dv7><meta id=bmi-dv9><meta id=bmi-dv8><meta id=bmi-dv11><meta id=bmi-dv12><meta id=bmi-dv13><meta id=bmi-dv14><meta id=bmi-dv15><meta id=bmi-dv16><meta id=bmi-dv17><meta id=bmi-dv18><meta id=bmi-dv19><meta id=bmi-dv22><meta id=bmi-dv31><meta id=bmi-dv23><meta id=bmi-dv25><meta id=bmi-dv27><meta id=bmi-dv28><meta id=bmi-dv32><meta id=bmi-dv33><meta id=bmi-dv34><meta id=bmi-dv35><meta id=bmi-dv36><meta id=bmi-dv37><meta id=bmi-dv38><meta id=bmi-dv39><meta id=bmi-dv40><meta id=bmi-dv41><meta id=bmi-dv42><meta id=bmi-dv43><meta id=bmi-dv44><meta id=bmi-dv45><meta id=bmi-dv46><meta id=bmi-dv47><meta id=bmi-dv29><meta id=bmi-dv48><meta id=bmi-dv49><meta id=bmi-dv50><meta id=territory-final><div id=build-stamp style="text-align:center;font:11px Arial;color:#888;padding:10px 0">Dashboard build: 04-Dec-2026 | Dealer score layout cleanup (filters on top, TIV / RTO coverage / DPMS boxes) | Cost per machine (Sales team + maps) | DPMS score (dealer popup + map) | Target maps RTO view fix | district zoom | view history</div>

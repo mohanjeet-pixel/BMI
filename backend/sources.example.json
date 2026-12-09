@@ -1,0 +1,30 @@
+{
+  "_comment": "Copy to sources.json (kept out of git) and fill in the Google Sheet IDs. Share every sheet with the service account (Viewer).",
+  "targetFiles": [
+    [
+      "<sheet id>",
+      "Kerala F2027"
+    ],
+    [
+      "<sheet id>",
+      "Tamilnadu F2027"
+    ]
+  ],
+  "aspTrackingSheetId": "<BULL_ASP_Monthly_Tracking sheet id>",
+  "aspSouthSheetId": "<ASP DATA South sheet id>",
+  "aspSouthRange": "A1:Z",
+  "dpmsSheetId": "<CRM - CSD MASTER sheet id>",
+  "dpmsRange": "'Consolidated Months - API'!A1:L",
+  "costSheetId": "<Cost per machine SH wise sheet id>",
+  "costRange": "Sheet1!A1:P",
+  "serviceSheetId": "<Dealer Details - Service CRM sheet id>",
+  "serviceRanges": [
+    "'machine population'!A:C",
+    "'service technicians'!D:D"
+  ],
+  "showroomSheetId": "<Bull Dealer details sheet id>",
+  "showroomRange": "A1:H",
+  "doSheetId": "<DO Outstanding sheet id (tab ZFI..., remarks, finance_approvals)>",
+  "doCustomerSheetId": "<DO OUTSTANDING LIST sheet id (end customer names)>",
+  "lossPoolSheetId": "<EMI Pending for more than 3 months sheet id>"
+}
